@@ -1,0 +1,5 @@
+{
+  "name": "NAS REDES",
+  "description": "Rede Social de Artistas: Talentos, Monetização e Networking.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
